@@ -166,6 +166,7 @@ _SAE J2534 Standard_
 * [j2534-tcp](https://github.com/brandonros/j2534-tcp) - Virtual J2534 driver over TCP/IP.
 * [SharpWrap2534](https://github.com/MEAT-Inc/SharpWrap2534) - The Ultimate J2534 Wrapper Suite.
 * [gocanflasher](https://github.com/roffe/gocanflasher) - Trionic 5/7/8 CANbus flasher with J2534 support.
+* [openport-j2534](https://github.com/bisak/openport-j2534) - Open-source multiplatform J2534 driver
 
 
 ## Utils
@@ -249,6 +250,7 @@ _SAE J2534 Standard_
 * [CanoPy](https://github.com/tbruno25/canopy) - A python gui used to visualize and plot message payloads in real time.
 * [PythonVectorXL](https://github.com/Prindl/PythonVectorXL) - Complete python ctypes wrapper lib for the Vector XL Driver Library. Contains the #define instructions, struct/union typdef instructions and function definitions (loads the DLL as well) of the 'vxlapi.h' _(Windows only)_. Inspired by `python-can`.
 * [py4can](https://github.com/SikkandarSulaiman/py4can) - Python utility to send and receive CAN messages through CANalyzer.
+* [GKBus](https://github.com/Dante383/gkbus) - High level automotive protocol library
 
 ### CAN-over-IP
 
@@ -280,6 +282,7 @@ _SAE J2534 Standard_
 * [iso15765-canbus](https://github.com/devcoons/iso15765-canbus) -  Implementation of ISO15765-2 in C.
 * [CanKit](https://github.com/pkuyo/CanKit) - Cross-platform C#/.NET CAN communication library with a unified API across multiple CAN adapters.
 * [CANvenient](https://github.com/CANopenTerm/CANvenient) - An abstraction layer for multiple CAN APIs on Windows and Linux.
+* [GKBus](https://github.com/Dante383/gkbus) - High level automotive protocol library
 
 ### Examples
 
