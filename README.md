@@ -220,6 +220,7 @@ _SAE J2534 Standard_
 * [BUSMASTER-NG](https://github.com/teoCLMR/busmaster-ng) - Maintained fork of BUSMASTER for Windows 7–11: CAN and LIN monitoring, logging, replay and node simulation, with direct DBC loading.
 * [Canmetry](https://github.com/WanderZil/canmetry) - Browser-based CAN log viewer for BLF, ASC, CSV, MF4, and DBC, with local decoding and Graph, Trace, and DBC views.
 * [cantraceviewer](https://github.com/tomrford/cantraceviewer) - Free, open-source and private web-based CAN log plotter for ASC, BLF, MF4 and TRC with DBC decoding.
+* [Fieldbench](https://github.com/Huckcity/fieldbench) - Cross-platform Rust + WebAssembly CAN/CAN-FD, DBC/ARXML, BLF/MF4, ISO 14229 UDS, Restbus/CAPL, and STL bus engineering workbench (web app, CLI, VS Code extension, Python/TS SDKs).
 
 
 
