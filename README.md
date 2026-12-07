@@ -249,6 +249,7 @@ _SAE J2534 Standard_
 * [CanoPy](https://github.com/tbruno25/canopy) - A python gui used to visualize and plot message payloads in real time.
 * [PythonVectorXL](https://github.com/Prindl/PythonVectorXL) - Complete python ctypes wrapper lib for the Vector XL Driver Library. Contains the #define instructions, struct/union typdef instructions and function definitions (loads the DLL as well) of the 'vxlapi.h' _(Windows only)_. Inspired by `python-can`.
 * [py4can](https://github.com/SikkandarSulaiman/py4can) - Python utility to send and receive CAN messages through CANalyzer.
+* [dexhand-can-protocol-tools](https://github.com/guma-robots/dexhand-can-protocol-tools) - Zero-dependency Python CAN 2.0A/2.0B frame codec, SMBus CRC-8 (poly 0x07) checker, and offline SocketCAN candump heartbeat/thermal/over-current diagnostic CLI for multi-finger robotic hands.
 
 ### CAN-over-IP
 
