@@ -130,6 +130,7 @@ _ISO 14229 Standard_
 * [python-UDSonCAN](https://github.com/pylessard/python-udsoncan) - Python implementation of UDS ISO-14229 standard.
 * [uds-c](https://github.com/openxc/uds-c) - Unified Diagnostics Service (UDS) and OBD-II C Library.
 * [iso14229](https://github.com/driftregion/iso14229) - C implementation of UDS ISO-14229 server and client for embedded systems.
+* [UDS and OBD2 Message Decoder](https://ocsaly.com/tools/uds-obd2-decoder/) - Free online decoder: paste raw CAN frames, candump output, ELM327 output or hex bytes; it joins ISO-TP multi-frame messages and explains OBD-II modes/PIDs, UDS services, DIDs, DTCs with status bits and negative response codes.
 
 ### ISO-TP
 
@@ -477,6 +478,7 @@ All kind of HW like CAN bus USB2CAN dongles, loggers, sniffers, adapters, etc.
 * [Bit Timing Calculator for CAN FD](https://kvaser.com/support/calculators/can-fd-bit-timing-calculator/) - Online tool to calculate detailed bit timing parameters for general CAN FD devices.
 * [STM8S208 CAN Speed Calculator](https://github.com/iDoka/STM8S208-CAN-Speed-Calculator) - CAN Speed Calculator for STM8 (perhaps it also works for STM32 family).
 * [STMG431 FDCAN SOLVER](https://phryniszak.github.io/stm32g-fdcan/) - Online tool to calculate bit timing parameters for STM32G4 (likely compatible with STM32G0).
+* [CAN Bit Timing Calculator](https://ocsaly.com/tools/can-bit-timing-calculator/) - Free online tool for MCP2515, STM32 bxCAN, ESP32 TWAI, SJA1000 and Linux SocketCAN: lists valid prescaler/segment splits, sample point, clock tolerance and cable length checks, and outputs register values or the `ip link` command.
 
 ---
 
