@@ -122,6 +122,7 @@ Permanent URL to this list: https://github.com/iDoka/awesome-canbus
 * [freediag](https://github.com/fenugrec/freediag) - Free diagnostic software for OBD-II compliant motor vehicles.
 * [pyvit](https://github.com/linklayer/pyvit) - Python Vehicle Interface Toolkit _(archived)_.
 * [OBDium](https://github.com/provrb/obdium) - Vehicle diagnostics app for live OBD-II data, fault code analysis, and offline VIN decoding over ELM327 adapters.
+* [AutoCAN](https://github.com/lewisQ17/autocan) - Desktop app (macOS, Windows) for OBD-II/UDS diagnostics over ELM327, slcan, GVRET and J2534 adapters. Read-only by default, with a built-in simulated car for trying it without hardware.
 
 ### UDS
 
