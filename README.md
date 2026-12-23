@@ -122,6 +122,7 @@ Permanent URL to this list: https://github.com/iDoka/awesome-canbus
 * [freediag](https://github.com/fenugrec/freediag) - Free diagnostic software for OBD-II compliant motor vehicles.
 * [pyvit](https://github.com/linklayer/pyvit) - Python Vehicle Interface Toolkit _(archived)_.
 * [OBDium](https://github.com/provrb/obdium) - Vehicle diagnostics app for live OBD-II data, fault code analysis, and offline VIN decoding over ELM327 adapters.
+* [Obdaryn](https://github.com/liviu-hariton/obdaryn) - Read-only OBD-II diagnostics app for macOS with plain-language trouble codes, multi-module scans, and live data over ELM327 Wi-Fi adapters.
 
 ### UDS
 
