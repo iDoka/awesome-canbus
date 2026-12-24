@@ -46,6 +46,7 @@ Permanent URL to this list: https://github.com/iDoka/awesome-canbus
   * [UDS](#uds)
   * [ISO-TP](#iso-tp)
   * [J1939 Tools](#j1939-tools)
+  * [ISOBUS Tools](#isobus-tools)
   * [J2534 Tools](#j2534-tools)
 * [Utils](#utils)
   * [Common](#common)
@@ -155,6 +156,13 @@ _SAE J1939 Standard_
 * [python-can-j1939](https://github.com/juergenH87/python-can-j1939) - Package provides SAE J1939 support for Python developers.
 * [Open-SAE-J1939](https://github.com/DanielMartensson/Open-SAE-J1939) - SAE J1939 protocol free to use for embedded systems or PC with CAN-bus.
 * [embr::j1939](https://github.com/malachi-iot/j1939) - Lean, portable J1939 library for embedded MCUs.
+
+### ISOBUS Tools
+
+_ISO 11783 Standard (agricultural and forestry machinery)_
+
+* [AgIsoStack++](https://github.com/Open-Agriculture/AgIsoStack-plus-plus) - C++ library for ISOBUS and J1939 with virtual terminal and task controller support (client and server), for Linux, Windows, macOS and ESP32.
+* [AgIsoVirtualTerminal](https://github.com/Open-Agriculture/AgIsoVirtualTerminal) - Experimental ISOBUS virtual terminal (ISO 11783-6) for Windows, Linux, macOS and Android, shows the screens of connected implements and lets you operate them.
 
 ### J2534 Tools
 
