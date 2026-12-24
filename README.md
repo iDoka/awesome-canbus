@@ -161,8 +161,8 @@ _SAE J1939 Standard_
 
 _ISO 11783 Standard (agricultural and forestry machinery)_
 
-* [AgIsoStack++](https://github.com/Open-Agriculture/AgIsoStack-plus-plus) - Open-source C++ ISOBUS (ISO 11783) and J1939 CAN stack with virtual terminal and task controller clients, runs on Linux (SocketCAN), Windows and macOS (PEAK PCAN) and ESP32.
-* [AgIsoVirtualTerminal](https://github.com/Open-Agriculture/AgIsoVirtualTerminal) - Experimental open-source ISOBUS virtual terminal (ISO 11783-6) that shows an implement's screen on a PC over a CAN adapter.
+* [AgIsoStack++](https://github.com/Open-Agriculture/AgIsoStack-plus-plus) - C++ library for ISOBUS and J1939 with virtual terminal and task controller support (client and server), for Linux, Windows, macOS and ESP32.
+* [AgIsoVirtualTerminal](https://github.com/Open-Agriculture/AgIsoVirtualTerminal) - Experimental ISOBUS virtual terminal (ISO 11783-6) for Windows, Linux, macOS and Android, shows the screens of connected implements and lets you operate them.
 
 ### J2534 Tools
 
