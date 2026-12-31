@@ -267,6 +267,7 @@ _SAE J2534 Standard_
 * [canqv](https://github.com/kurt-vd/canqv) - Quick CAN frame inspection using CAN_RAW.
 * [Candle.NET](https://github.com/elliotwoods/Candle.NET) - .NET wrapper for the Candle API for candlelight CAN bus gateways/analysers (e.g. CANable, CANtact, etc).
 * [canSerializer](https://github.com/zainahm3d/canSerializer) - Lib for serializing and deserializing CAN frames for transmission over a non CAN transport layer (Can be used to transport CAN frames over UART, SPI, etc).
+* [crc8.net E2E calculator](https://crc8.net/e2e.html) - Online calculator and checker for the CRC and counter of AUTOSAR E2E Profile 1, 2 and 5 messages.
 
 
 ### Libraries
